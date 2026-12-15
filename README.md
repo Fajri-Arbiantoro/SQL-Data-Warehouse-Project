@@ -53,7 +53,5 @@ I'm always open to learning opportunities, collaboration, and connecting with pe
 
 ### Connect with Me
 
-### Connect with Me
-
 - **GitHub:** [Fajri-Arbiantoro](https://github.com/Fajri-Arbiantoro)
 - **LinkedIn:** [Fajri Arbiantoro](https://www.linkedin.com/in/fajri-arbiantoro-635375247/)
