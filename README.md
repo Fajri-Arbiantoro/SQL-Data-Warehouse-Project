@@ -15,7 +15,7 @@ The project uses data from two source systems:
 - **ERP (Enterprise Resource Planning):** Provides business and transactional data.
 - **CRM (Customer Relationship Management):** Provides customer-related data.
 
-The source data is provided through CSV files and will be integrated into the data warehouse for further processing and transformation.
+The source data is provided through CSV files and is ingested into the data warehouse for further processing and transformation.
 
 ## Data Architecture
 
@@ -25,11 +25,25 @@ The project follows the Medallion Architecture approach, implemented using three
 - **Silver Layer:** Handles data cleaning, standardization, and transformation.
 - **Gold Layer:** Contains business-ready datasets designed for analytical purposes and reporting.
 
+### Architecture Diagram
+
+The diagram below illustrates the overall architecture of the data warehouse and its three-layer structure.
+
+![Data Warehouse Architecture](Images/Data%20Architecture.drawio.png)
+
+## Data Flow
+
+The data flow diagram provides a visual overview of how data moves through the data warehouse process, from the source systems toward the analytical layers.
+
+![Data Warehouse Data Flow](Images/data_flow_diagram.drawio.png)
+
 ## Data Ingestion
 
 Data from ERP and CRM source systems is provided through CSV files. The project uses SQL Server's `BULK INSERT` command to import the source data into the Bronze Layer.
 
 Bronze tables are created manually using SQL Server `CREATE TABLE` statements. Conditional checks using `OBJECT_ID()` and `DROP TABLE` are included to support script re-execution during development.
+
+The SQL Server instance runs in a Docker container, and the CSV files are made accessible to SQL Server through the container's file system.
 
 ## Technology Stack
 
@@ -38,6 +52,7 @@ Bronze tables are created manually using SQL Server `CREATE TABLE` statements. C
 - **MSSQL Extension:** SQL Server connectivity within VS Code.
 - **Docker:** Containerized SQL Server environment.
 - **CSV:** Source data format.
+- **Git & GitHub:** Version control and project documentation.
 
 ## About Me
 
