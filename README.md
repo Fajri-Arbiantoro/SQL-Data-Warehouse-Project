@@ -35,7 +35,19 @@ The diagram below illustrates the overall architecture of the data warehouse and
 
 The data flow diagram provides a visual overview of how data moves through the data warehouse process, from the source systems toward the analytical layers.
 
-![Data Warehouse Data Flow](Images/data_flow_diagram.drawio.png)
+![Data Flow](Images/data_flow_diagram.png)
+
+## Data Integration
+
+The data integration shows how original data source (CRM & ERP) connect to each other.
+
+![Data Integration](Images/data_integration.png)
+
+## Data Model
+
+The data model in this project is conceptual and logical using the Star Schema.
+
+![Data Model](Images/data_model.png)
 
 ## Data Ingestion
 
