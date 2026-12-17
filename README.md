@@ -45,7 +45,7 @@ The data integration shows how original data source (CRM & ERP) connect to each 
 
 ## Data Model
 
-The data model in this project is conceptual and logical using the Star Schema.
+The data model in this project is conceptual and logical using the Star Schema with relationship One Mandatory to Many (Optional).
 
 ![Data Model](Images/data_model.png)
 
