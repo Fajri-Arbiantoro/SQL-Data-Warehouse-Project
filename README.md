@@ -35,7 +35,7 @@ The diagram below illustrates the overall architecture of the data warehouse and
 
 The data flow diagram provides a visual overview of how data moves through the data warehouse process, from the source systems toward the analytical layers.
 
-![Data Flow](Images/data_flow_diagram.png)
+![Data Flow](Images/data_flow_diagram.drawio.png)
 
 ## Data Integration
 
