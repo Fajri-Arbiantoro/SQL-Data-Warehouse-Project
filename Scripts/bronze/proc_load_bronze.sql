@@ -74,7 +74,7 @@ BEGIN
         TRUNCATE TABLE bronze.crm_sales_details;
 
         PRINT '>> Inserting The Data Into: bronze.crm_sales_details';
-        -- Insert data from crm source into bronze.crm_sales_detailstable
+        -- Insert data from crm source into bronze.crm_sales_details table
         BULK INSERT bronze.crm_sales_details
         FROM '/var/opt/mssql/source_crm/sales_details.csv'
         WITH(
@@ -149,15 +149,15 @@ BEGIN
     END TRY
     BEGIN CATCH
         PRINT '================================================='
-        PRINT 'ERROR OCCURED DURING LOADING BRONZE LAYER'
+        PRINT 'ERROR OCCURRED DURING LOADING BRONZE LAYER'
         PRINT 'Error Message' + ERROR_MESSAGE();
         PRINT 'Error Number' + CAST(ERROR_NUMBER() AS NVARCHAR);
         PRINT 'Error Line' + CAST(ERROR_LINE() AS NVARCHAR);
-        PRINT 'Error State' + ERROR_STATE();
+        PRINT 'Error State' + CAST(ERROR_STATE() AS NVARCHAR);
         PRINT '================================================='
     END CATCH
 END
 GO
 
 -- Execute
-EXEC bronze.load_bronze;
+-- EXEC bronze.load_bronze;
