@@ -237,6 +237,7 @@ BEGIN
                 TRIM(' ' + CHAR(9) + CHAR(10) + CHAR(13) FROM maintenance) AS maintenance
             FROM bronze.erp_px_cat_g1v2;
             SET @end_time = GETDATE();
+            SET @batch_end_time = GETDATE();
             PRINT 'Loading Silver Layer is Completed';
             PRINT '>> Total Load Duration: ' + CAST(DATEDIFF(second, @batch_start_time, @batch_end_time) AS NVARCHAR) + ' seconds'; 
         END TRY
