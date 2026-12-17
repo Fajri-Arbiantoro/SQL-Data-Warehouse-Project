@@ -119,6 +119,15 @@ The referential-integrity check is especially important because the fact view us
 
 Run the Gold quality checks after the Bronze and Silver loading procedures have completed and the Gold views have been created.
 
+### Validation Results
+
+| Check | Result |
+|---|---|
+| Duplicate customer and product surrogate keys | None |
+| Duplicate `customer_id` | None |
+| Sales rows without a matching dimension | None |
+| Silver vs Gold sales row count | 60,398 = 60,398 |
+
 ## Related Scripts and Documentation
 
 - [Gold view definitions](../Scripts/gold/ddl_gold.sql)

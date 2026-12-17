@@ -42,6 +42,7 @@ HAVING COUNT(*) > 1;
 -- Checking 'gold.fact_sales'
 -- ====================================================================
 -- Check the data model connectivity between fact and dimensions
+-- Expectations: No results
 SELECT *
 FROM gold.fact_sales AS f  
 LEFT JOIN gold.dim_products AS p 

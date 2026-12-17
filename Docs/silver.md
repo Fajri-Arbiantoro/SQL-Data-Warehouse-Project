@@ -19,6 +19,17 @@ The Silver Layer receives data from the Bronze Layer, which contains raw data ex
 
 The Silver table structures are designed to accommodate the cleaned and transformed data.
 
+## Transformation Rules by Table
+
+| Table | Rules |
+|---|---|
+| `crm_cust_info` | Trim names, map marital status and gender codes, keep the latest record per customer |
+| `crm_prd_info` | Split product key into `cat_id` and `prd_key`, set NULL cost to 0, map product line codes, derive end date from the next start date |
+| `crm_sales_details` | Set invalid dates to NULL, recalculate inconsistent sales, derive invalid prices |
+| `erp_cust_az12` | Remove `NAS` prefix, set future birthdates to NULL, standardize gender |
+| `erp_loc_a101` | Remove hyphens from `cid`, standardize country names, label blanks as `Unknown` |
+| `erp_px_cat_g1v2` | Remove hidden whitespace from `maintenance` |
+
 ## Data Cleansing and Transformation
 
 Several data-cleaning and transformation techniques are implemented, including:

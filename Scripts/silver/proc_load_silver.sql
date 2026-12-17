@@ -254,4 +254,4 @@ END
 GO
 
 -- Execute
-EXEC silver.load_silver;
+-- EXEC silver.load_silver;
