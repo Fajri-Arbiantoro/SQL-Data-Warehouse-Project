@@ -110,9 +110,10 @@ A production-oriented warehouse that needs persistent surrogate keys would commo
 ## Data Quality Validation
 
 The repository includes `Tests/quality_checks_gold.sql`, which checks:
-- Uniqueness of generated customer surrogate keys.
-- Uniqueness of generated product surrogate keys.
+- Uniqueness of generated customer and product surrogate keys.
+- Uniqueness of customer and product business keys in the dimension views, helping prevent joins from multiplying fact rows.
 - Whether each fact record can be matched to both dimension views through its surrogate keys.
+- Whether the Gold fact-view row count matches the Silver sales-detail row count. A higher Gold count can indicate duplicate business keys in a dimension causing a join to multiply sales-detail records.
 
 The referential-integrity check is especially important because the fact view uses LEFT JOINs. Unmatched business identifiers result in NULL dimension keys rather than causing the sales record to be removed.
 
