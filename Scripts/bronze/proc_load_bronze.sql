@@ -18,10 +18,6 @@ Usage Example:
 ===============================================================================
 */
 
--- Execute
-EXEC bronze.load_bronze;
-GO
-
 -- Create stored procedure
 CREATE OR ALTER PROCEDURE bronze.load_bronze AS
 BEGIN
@@ -161,3 +157,7 @@ BEGIN
         PRINT '================================================='
     END CATCH
 END
+GO
+
+-- Execute
+EXEC bronze.load_bronze;
