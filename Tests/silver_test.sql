@@ -19,9 +19,6 @@ Notes:
 ===============================================================================
 */
 
-USE DataWarehouse;
-GO
-
 /*=============================================================================
   1. ROW COUNT CHECKS
   Compare Bronze and Silver counts. Customer count can decrease because the
