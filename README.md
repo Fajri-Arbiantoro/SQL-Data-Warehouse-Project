@@ -29,7 +29,7 @@ The project follows the Medallion Architecture approach, implemented using three
 
 The diagram below illustrates the overall architecture of the data warehouse and its three-layer structure.
 
-![Data Warehouse Architecture](Images/Data%20Architecture.drawio.png)
+![Data Warehouse Architecture](Images/data_architecture.drawio.png)
 
 ## Data Flow
 
