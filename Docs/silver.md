@@ -89,3 +89,15 @@ The Silver Layer uses a Full Load approach:
 2. Cleansed and transformed records are inserted from the corresponding Bronze table.
 
 This refreshes the Silver tables using the latest available Bronze data whenever the stored procedure is executed.
+
+### Validation Results
+
+| Check | Result |
+|---|---|
+| Duplicate or NULL primary keys | None |
+| Unwanted spaces in text fields | None |
+| Negative or NULL product cost | None |
+| Order date after ship or due date | None |
+| Sales ≠ quantity × price | None |
+| Invalid order dates in Bronze | 19, converted to NULL in Silver |
+| Birthdates before 1924 | 15 distinct dates (update after your decision) |
