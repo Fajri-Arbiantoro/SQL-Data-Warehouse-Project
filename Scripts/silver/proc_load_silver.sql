@@ -179,7 +179,7 @@ BEGIN
                     ELSE cid 
                 END AS cid,
                 CASE 
-                    WHEN bdate > GETDATE() THEN NULL
+                    WHEN bdate > GETDATE() OR bdate < '1924-01-01' THEN NULL
                     ELSE bdate
                 END AS bdate,                   -- Set future birthdates to NULL                                      
                 CASE UPPER(TRIM(' ' + CHAR(9) + CHAR(10) + CHAR(13) FROM gen))      -- Remove hidden line breaks, tabs, and spaces 
@@ -254,4 +254,4 @@ END
 GO
 
 -- Execute
--- EXEC silver.load_silver;
+-- EXEC silver.load_silver
